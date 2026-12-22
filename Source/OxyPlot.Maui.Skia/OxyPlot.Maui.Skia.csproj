@@ -21,6 +21,8 @@
 		<PackageProjectUrl>https://oxyplot.github.io/</PackageProjectUrl>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<RepositoryUrl>https://github.com/oxyplot/oxyplot-maui</RepositoryUrl>
+
+		<EnableTrimAnalyzer>true</EnableTrimAnalyzer>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="$(TargetFramework.Contains('net10'))">
