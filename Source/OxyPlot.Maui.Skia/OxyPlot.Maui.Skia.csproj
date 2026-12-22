@@ -24,6 +24,7 @@
 
 		<EnableTrimAnalyzer>true</EnableTrimAnalyzer>
 		<VerifyReferenceTrimCompatibility>true</VerifyReferenceTrimCompatibility>
+		<EnableSingleFileAnalyzer>true</EnableSingleFileAnalyzer>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="$(TargetFramework.Contains('net10'))">
