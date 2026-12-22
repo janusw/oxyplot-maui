@@ -23,6 +23,7 @@
 		<RepositoryUrl>https://github.com/oxyplot/oxyplot-maui</RepositoryUrl>
 
 		<IsAotCompatible>true</IsAotCompatible>
+		<VerifyReferenceAotCompatibility>true</VerifyReferenceAotCompatibility>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="$(TargetFramework.Contains('net10'))">
